@@ -6,6 +6,7 @@ the following signature:
 ```
 int(*)(long, long, long, long, long, long, long*,long)
 ```
+The meaning of the parameters depends on the syscall that is being intercepted.
 
 # Register a new CAPIO posix handler
 To be able to capture the newly implemented syscall, two things have to be done:
