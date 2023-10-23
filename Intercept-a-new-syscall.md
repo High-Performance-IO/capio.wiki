@@ -1,4 +1,4 @@
-# Implement a new system call
+# Implement a new system call handler
 For each new system call implemented in CAPIO, unless the 
 behaviour is the same of a previously added system call, a new file should be added. The handler must have 
 the following signature: 
