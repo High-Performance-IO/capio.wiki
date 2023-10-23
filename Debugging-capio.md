@@ -1,7 +1,7 @@
 Debug happens in two different ways, depending on the fact that you are debugging the server or the intercepting library. 
 
 ## Enable logging
-To enable logging, run cmake with `-DCAPIO_LOG=TRUE` as parameters, and then compile. 
+To enable logging, run cmake with `-DCAPIO_LOG=TRUE` as parameters, and then compile. Log messages are not going to be compiled when building without `-DCAPIO_LOG=TRUE`.
 
 ## Log levels
 Capio uses different log levels. To be more precise, a macro `CAPIO_MAX_LOG_LEVEL` is defined in both `src/posix/libcapio_posix.cpp` and in `src/server/capio_server.cpp`. This is done to allow different log levels on the two components.
