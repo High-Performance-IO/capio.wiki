@@ -21,12 +21,16 @@ The shared library will log by printing log messages to stderr.
 Every time a function is called, a first call will occur printing the parameters of the call, then some optional log messages might occur, and finally a message that will say when the function returned. 
 
 The log entry has this general form:
-`tis[caller_tid] - at[function]: message`
+
+`tid[caller_tid] - at[function]: message`
+
 where calelr_tid is the tid of the process that wrote the log entry, and the function is where it was generated.
 
 ## Adding log to new functions
 First of all, to be able to use logging inside of a function, the first thing to do is to add the following line:
+
 `START_LOG(tid, message, ...)`
+
 where
 - tid: should be the tid (if available) of the calling function
 - message: is a string that will be formatted
