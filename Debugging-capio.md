@@ -31,11 +31,13 @@ where calelr_tid is the tid of the process that wrote the log entry, and the fun
 ## Adding log to new functions
 First of all, to be able to use logging inside of a function, the first thing to do is to add the following line:
 
-`START_LOG(tid, message, ...)`
+`START_LOG(tid, message, ...);`
 
 where
 - tid: should be the tid (if available) of the calling function
 - message: is a string that will be formatted
 - ...: are the parameters that will be added to the string 
 
-Afer this the `LOG("message", ...)` method is available to be used to print custom log messages.
+Afer this the `LOG("message", ...);` method is available to be used to print custom log messages.
+
+It is also possible to log error messages, wich will result in fatal termination with `ERR_EXIT(message, ...);`
