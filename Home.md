@@ -2,7 +2,7 @@
 > [!NOTE] 
 > This wiki is a WIP...
 
-### Compile capio
+# Compile capio
 
 ```bash
 git clone https://github.com/High-Performance-IO/capio.git capio && cd capio
@@ -12,7 +12,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 
 It is also possible to enable log in CAPIO, by defining `-DCAPIO_LOG=TRUE`.
 
-## Use CAPIO in your code
+# Use CAPIO in your code
 
 Good news! You don't need to modify your code to benefit from the features of CAPIO. You have only to do three steps (
 the first is optional).
