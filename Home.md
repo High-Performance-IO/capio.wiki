@@ -1,6 +1,6 @@
 
-> [!NOTE] 
-> This wiki is a WIP...
+> [!WARNING] 
+> This wiki is a WIP... to get direct help [Create a new issue](https://github.com/High-Performance-IO/capio/issues/new)
 
 # Compile capio
 
