@@ -148,7 +148,7 @@ This interruption occurs because the semantics is "on_termination", which mandat
 ```json
 
 {
-  "name": "1000_genome",
+  "name": "my_workflow",
   "IO_Graph": [
     {
       "name": "writer",
