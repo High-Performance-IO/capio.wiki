@@ -8,7 +8,7 @@ In this example we have a workflow composed by two applications. The first appli
 
 ```json
 {
-  "name": "1000_genome",
+  "name": "my_workflow",
   "IO_Graph": [
     {
       "name": "writer",
