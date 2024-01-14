@@ -14,10 +14,15 @@ Capio uses different log levels. To be more precise, a macro `CAPIO_MAX_LOG_LEVE
 Logging functionality is implemented in `src/common/capio/logger.hpp`
 
 ## Logging on capio_server
-CAPIO server will log to the logfile provided at launch. if no log file name was specified, it will log to a default logfile called `server_rank_[].log`. Different server istances, wich are all started with mpirun, will have a different number following the logfile, to distinguish the different process. If you will run two capio_server with different mpirun invocation, logfiles will be mixed.
+CAPIO server will log to the logfile provided at launch. if no log file name was specified, it will log to a default logfile called `server_thread_[].log`. Different server instances, will have a different number following the logfile, to distinguish the different process. 
+you can also specify the folloding parameter at launch time:
+- `-d` or `--log-dir` will create a folder containing all the server logs
+- `l` or `--log` will create the logfiles with the specified prefix
 
 ## Logging on libcapio_posix.so
-The shared library will log by printing log messages to stderr. 
+Capio posix uses environment variables to command the logging behavior of capio. you can specify:
+-`CAPIO_LOGFILE` wich will change the prefix of each log file
+- `CAPIO_LOGDIR` which will change the folder name that contains all the logs
 
 ## Logging explained.
 Every time a function is called, a first call will occur printing the parameters of the call, then some optional log messages might occur, and finally a message that will say when the function returned. 
