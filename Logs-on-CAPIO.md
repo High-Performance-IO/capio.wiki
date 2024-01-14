@@ -10,6 +10,12 @@ By default, capio logs to a folder named `capio_logs`. inside that folder, two m
 
 The name of the master log folder (the one that by default is called `capio_logs` can be changed for both server and posix in the way explained below. The prefix of the log file names can also be changed as described below.
 
+> [!CAUTION]
+> CAPIO can, and more importantly WILL, create massive log file. be prepared to see gigabytes of logs generated
+
+> [!CAUTION]
+> Logging capabilities carries overhead when compiled into CAPIO. for production applications, DO NOT COMPILE logging capabilities in capio
+
 ## Log levels
 Capio uses different log levels. To be more precise, a macro `CAPIO_MAX_LOG_LEVEL` is defined in both `src/posix/libcapio_posix.cpp` and in `src/server/capio_server.cpp`. This is done to allow different log levels on the two components.
 
