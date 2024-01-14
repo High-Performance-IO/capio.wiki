@@ -23,7 +23,7 @@ the first is optional).
    want to execute your program (one deamon for each node). If you desire to specify a custom folder
    for capio, set `CAPIO_DIR` as a enviroment variable.
    ```bash
-   [CAPIO_DIR=your_capiodir] mpiexec -N 1 --hostfile your_hostfile src/capio_server conf.json 
+   [CAPIO_DIR=your_capiodir] mpiexec -N 1 --hostfile your_hostfile [build_dir]src/server/capio_server -c conf.json 
    ```
 
 > [!NOTE] 
