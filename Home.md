@@ -27,7 +27,7 @@ the first is optional).
    ```
 
 > [!NOTE] 
-> if `CAPIO_DIR` is not specified when launching caio_Server, it will default to the current working directory of
+> if `CAPIO_DIR` is not specified when launching capio_server, it will default to the current working directory of
 capio_server.
 
 3) Launch your programs preloading the CAPIO shared library like this:
