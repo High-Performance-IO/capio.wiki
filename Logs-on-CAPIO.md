@@ -14,6 +14,9 @@ The name of the master log folder (the one that by default is called `capio_logs
 > CAPIO can, and more importantly WILL, create massive log file. be prepared to see gigabytes of logs generated
 
 > [!CAUTION]
+> CAPIO logs will leak the content of the file to the logs. If you need to send US logs, be shure that the data on which your tests are executed, do not contain sensitive information! 
+
+> [!CAUTION]
 > Logging capabilities carries overhead when compiled into CAPIO. for production applications, DO NOT COMPILE logging capabilities in capio
 
 ## Log levels
