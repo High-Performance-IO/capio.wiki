@@ -22,32 +22,32 @@ In this example we have a workflow composed by two applications. The first appli
       ],
       "streaming": [
         {
-          "name": "file0.dat",
+          "name": ["file0.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file1.dat",
+          "name": ["file1.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file2.dat",
+          "name": ["file2.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file3.dat",
+          "name": ["file3.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file4.dat",
+          "name": ["file4.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file5.dat",
+          "name": ["file5.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         }
@@ -89,27 +89,27 @@ In this example we have a workflow composed by two applications. The first appli
       ],
       "streaming": [
         {
-          "name": "file0.dat",
+          "name": ["file0.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file1.dat",
+          "name": ["file1.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file2.dat",
+          "name": ["file2.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file3.dat",
+          "name": ["file3.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file4.dat",
+          "name": ["file4.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file5.dat",
+          "name": ["file5.dat"],
           "committed": "on_close"
         }
       ]
@@ -162,25 +162,25 @@ This interruption occurs because the semantics is "on_termination", which mandat
       ],
       "streaming": [
         {
-          "name": "file0.dat",
+          "name": ["file0.dat"],
           "committed": "on_close"
         },
         {
-          "name": "file1.dat",
+          "name": ["file1.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file3.dat",
+          "name": ["file3.dat"],
           "committed": "on_termination"
         },
         {
-          "name": "file4.dat",
+          "name": ["file4.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         },
         {
-          "name": "file5.dat",
+          "name": ["file5.dat"],
           "committed": "on_close",
           "mode": "noupdate"
         }
